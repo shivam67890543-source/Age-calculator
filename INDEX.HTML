@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AgeMaster — Professional Age Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <header>
+        <div class="logo">AM</div>
+        <div>
+          <h1>AgeMaster</h1>
+          <p class="lead">Professional age calculator with birthday countdown.</p>
+        </div>
+      </header>
+
+      <div class="grid">
+        <!-- Input Panel -->
+        <div class="panel">
+          <div>
+            <label for="dob">Date of birth</label>
+            <input id="dob" type="date" />
+          </div>
+          <div style="margin-top:10px">
+            <label for="time">Time of birth (optional)</label>
+            <input id="time" type="time" />
+          </div>
+
+          <div style="margin-top:12px" class="row">
+            <button id="calc" class="btn">Calculate Age</button>
+            <button id="clear" class="btn alt">Clear</button>
+          </div>
+
+          <div style="margin-top:12px" class="muted">Advanced options</div>
+          <div style="margin-top:8px;display:flex;gap:8px;align-items:center">
+            <input id="includeTime" type="checkbox" />
+            <label for="includeTime" class="small">Use time of birth for exact calculation</label>
+          </div>
+
+          <div class="meta">
+            <div class="small">Made by: <strong>Shivam Gupta</strong></div>
+            <div style="margin-left:auto" class="small">Format: YYYY-MM-DD</div>
+          </div>
+        </div>
+
+        <!-- Result Panel -->
+        <div class="panel">
+          <div style="display:flex;align-items:center;justify-content:space-between">
+            <div>
+              <div class="small">Result</div>
+              <div style="font-size:18px;font-weight:700;margin-top:6px" id="summary">No calculation yet</div>
+            </div>
+            <div>
+              <button id="copyBtn" class="btn alt">Copy</button>
+              <button id="exportBtn" class="btn">Export</button>
+            </div>
+          </div>
+
+          <div style="margin-top:12px" class="result">
+            <div class="stat"><div class="small">Years</div><div class="num" id="years">—</div></div>
+            <div class="stat"><div class="small">Months</div><div class="num" id="months">—</div></div>
+            <div class="stat"><div class="small">Days</div><div class="num" id="days">—</div></div>
+            <div class="stat"><div class="small">Total days</div><div class="num" id="totalDays">—</div></div>
+            <div class="stat"><div class="small">Total hours</div><div class="num" id="totalHours">—</div></div>
+            <div class="stat"><div class="small">Total seconds</div><div class="num" id="totalSeconds">—</div></div>
+          </div>
+
+          <div style="margin-top:12px" class="muted" id="note">Tip: Enter a valid birth date and click Calculate.</div>
+
+          <!-- Birthday Countdown -->
+          <div style="margin-top:20px">
+            <h3 style="margin:0;font-size:16px">Next Birthday Countdown</h3>
+            <div id="countdown" class="muted">—</div>
+          </div>
+        </div>
+      </div>
+
+      <footer>AgeMaster — Professional Age Calculator. Made by Shivam Gupta.</footer>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
